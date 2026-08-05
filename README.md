@@ -9,8 +9,8 @@ I'm a passionate developer who enjoys building clean, responsive, and user-frien
 
 ## 💻 Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,html,css,js,react,tailwind,nodejs,express,mongodb,git,github,vscode,postman&perline=7" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,mongodb,git,github,vscode,postman" />
 </p>
 
 ---
