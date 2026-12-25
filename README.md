@@ -1,49 +1,30 @@
-# Hi there 👋, I'm Ratan Mahata
+# Ratan Mahata
 
-### 💻 Full Stack Developer (MERN) | B.Tech IT Student
+```yaml
+role: Software Developer
+education: B.Tech IT · 2028
+interests:
+  - Backend Engineering
+  - Distributed Systems
+  - Open Source
+status: Learning by building
+```
 
-I'm a passionate developer who enjoys building clean, responsive, and user-friendly web applications. I love learning new technologies, solving problems, and continuously improving my skills.
+I build things to understand things.
 
----
+### Tools of the trade
 
-
-## 💻 Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express,mongodb,git,github,vscode,postman" />
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,cpp,python,react,nodejs,express,mongodb,postgres,redis,docker,nginx,linux,git" />
 </p>
 
----
+### Behind the commits
 
-## 🌱 Currently Learning
+Exploring what happens when traffic grows, servers fail,
+and simple applications become complex systems.
 
-- Advanced React
-- Backend Architecture
-- Data Structures & Algorithms
-- System Design Fundamentals
+[ratanmahata.in](https://ratanmahata.in)
 
 ---
 
-## 📌 Featured Projects
-
-- 🌐 Personal Portfolio
-- 📝 Full Stack Blog Application
-- 📒 Notes App
-- 💰 Expense Tracker
-
----
-
-## 🎯 Goals
-
-- Build impactful full-stack applications
-- Contribute to open source
-- Crack a Software Developer role
-- Keep learning something new every day
-
----
-
-> "Consistency beats motivation."
-
----
-
-⭐ Thanks for visiting my profile!
+`Always a work in progress.`
